@@ -63,6 +63,16 @@ The machine learning phase included:
 - Hyperparameter tuning
 - Model evaluation
 
+### 5. Power BI Dashboard
+
+Created a five-page interactive dashboard:
+
+- Executive Overview – Overall sales, profit, orders, and key performance indicators.
+- Sales Performance – Sales across products, categories, regions, and customer segments.
+- Profitability Analysis – Profit patterns, discounts, and monthly profitability.
+- Cusomer Analysis – Customer segments, top customers, and regional sales.
+- Shipping & Operations – Shipping methods, order trends, and average shipping duration.
+
 ## Technologies Used
 
 - Python
@@ -71,6 +81,7 @@ The machine learning phase included:
 - Matplotlib
 - Seaborn
 - Scikit-learn
+- Power BI 
 - Jupyter Notebook
 
 ## Results
